@@ -1,0 +1,52 @@
+ h1 {
+    color:rgb(240, 181, 191);
+  text-align: center;
+  border: 5px solid #f5d1d7;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body {
+ background-color: #fde6ea;
+}
+
+img {
+
+  float: right;
+  border: 25px solid transparent;
+  max-width: 50%;
+  
+}
+#imgaee{
+  position: absolute;
+  right: 1px;
+  bottom: 230px;
+  border: 25px solid transparent;
+  max-width: 50%;
+}
+
+#imggg{
+  position: absolute;
+  right: 1px;
+  bottom: -30px;
+  border: 25px solid transparent;
+  max-width: 50%;
+}
+
+h7 {
+    float: right;
+}
+
+h3 {
+    text-align:center
+}
+h4 {
+    text-align:center
+}
+
+hr {
+ color: #ffd0ee;
+}
+a:hover {
+  background-color: rgba(136, 145, 194, 0.475);
+  font-size: 18px;
+}
